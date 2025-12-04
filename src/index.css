@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design system - Aeronáutica Theme (Blue/Black) */
+
+@layer base {
+  :root {
+    --background: 210 50% 10%;
+    --foreground: 210 20% 95%;
+
+    --card: 210 45% 14%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 210 45% 14%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 200 70% 45%;
+    --primary-foreground: 0 0% 100%;
+    
+    --primary-light: 200 65% 55%;
+    --primary-dark: 200 75% 35%;
+
+    --secondary: 170 45% 35%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --secondary-light: 170 40% 45%;
+
+    --muted: 210 40% 18%;
+    --muted-foreground: 210 15% 65%;
+
+    --accent: 200 50% 20%;
+    --accent-foreground: 200 60% 85%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --success: 142 76% 36%;
+    --warning: 38 92% 50%;
+    --error: 0 70% 50%;
+
+    --border: 210 35% 22%;
+    --input: 210 35% 22%;
+    --ring: 200 70% 45%;
+
+    --radius: 0.75rem;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(200 70% 45%) 0%, hsl(200 65% 55%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(170 45% 35%) 0%, hsl(170 40% 45%) 100%);
+    --gradient-accent: linear-gradient(180deg, hsl(210 50% 15%) 0%, hsl(210 50% 8%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(210 50% 8%) 0%, hsl(200 60% 15%) 50%, hsl(210 50% 8%) 100%);
+    
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.3);
+    --shadow-lg: 0 10px 30px -5px hsl(0 0% 0% / 0.4);
+    --shadow-glow: 0 0 30px hsl(200 70% 45% / 0.3);
+
+    --sidebar-background: 210 45% 12%;
+    --sidebar-foreground: 210 20% 95%;
+    --sidebar-primary: 200 70% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 18%;
+    --sidebar-accent-foreground: 210 20% 95%;
+    --sidebar-border: 210 35% 22%;
+    --sidebar-ring: 200 70% 45%;
+  }
+
+  .dark {
+    --background: 210 50% 10%;
+    --foreground: 210 20% 95%;
+
+    --card: 210 45% 14%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 210 45% 14%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 200 70% 45%;
+    --primary-foreground: 0 0% 100%;
+    
+    --primary-light: 200 65% 55%;
+    --primary-dark: 200 75% 35%;
+
+    --secondary: 170 45% 35%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --secondary-light: 170 40% 45%;
+
+    --muted: 210 40% 18%;
+    --muted-foreground: 210 15% 65%;
+
+    --accent: 200 50% 20%;
+    --accent-foreground: 200 60% 85%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --success: 142 76% 36%;
+    --warning: 38 92% 50%;
+    --error: 0 70% 50%;
+
+    --border: 210 35% 22%;
+    --input: 210 35% 22%;
+    --ring: 200 70% 45%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(200 70% 45%) 0%, hsl(200 65% 55%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(170 45% 35%) 0%, hsl(170 40% 45%) 100%);
+    --gradient-accent: linear-gradient(180deg, hsl(210 50% 15%) 0%, hsl(210 50% 8%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(210 50% 8%) 0%, hsl(200 60% 15%) 50%, hsl(210 50% 8%) 100%);
+    
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.3);
+    --shadow-lg: 0 10px 30px -5px hsl(0 0% 0% / 0.4);
+    --shadow-glow: 0 0 30px hsl(200 70% 45% / 0.3);
+    
+    --sidebar-background: 210 45% 12%;
+    --sidebar-foreground: 210 20% 95%;
+    --sidebar-primary: 200 70% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 18%;
+    --sidebar-accent-foreground: 210 20% 95%;
+    --sidebar-border: 210 35% 22%;
+    --sidebar-ring: 200 70% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
